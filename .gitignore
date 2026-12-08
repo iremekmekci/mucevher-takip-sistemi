@@ -1,0 +1,15 @@
+# Visual Studio local files
+.vs/
+*.user
+*.suo
+
+# Build output
+bin/
+obj/
+
+# NuGet packages (restored from packages.config)
+packages/
+
+# Local secrets
+.env
+*.local.config
